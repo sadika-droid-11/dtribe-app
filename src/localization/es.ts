@@ -1,0 +1,77 @@
+export const es = {
+  // Profile Screen
+  profile: {
+    title: 'Perfil',
+    editProfile: 'Editar Perfil',
+    myActivity: 'Mi Actividad',
+    preferences: 'Preferencias',
+    componentDemo: 'Demo de Componentes',
+    componentDemoDescription: 'Ver iconos responsivos en acción',
+    changeProfilePicture: 'Cambiar Foto de Perfil',
+    changeProfilePictureDesc: 'Tomar una foto o elegir de la galería',
+    editPersonalInfo: 'Editar Información Personal',
+    editPersonalInfoDesc: 'Actualizar tu nombre, email y otros detalles',
+    privacySettings: 'Configuración de Privacidad',
+    privacySettingsDesc: 'Controlar quién puede ver tu perfil',
+    responsiveIconsDemo: 'Demo de Iconos Responsivos',
+    responsiveIconsDemoDesc: 'Los iconos se escalan automáticamente según la resolución del dispositivo',
+    closeDemo: 'Cerrar Demo',
+    cameraFunctionality: 'La funcionalidad de cámara se implementaría aquí',
+    editInfoDescription: 'La pantalla de editar información se abriría aquí',
+    privacyDescription: 'La configuración de privacidad se abriría aquí',
+    // Menu options
+    options: 'Opciones de Perfil',
+    bookmarks: 'Marcadores',
+    share: 'Compartir Perfil',
+    settings: 'Configuración',
+    // App sharing
+    shareApp: {
+      title: 'Aplicación DTribe',
+      message: '¡Descubre DTribe - la aplicación comunitaria definitiva para descubrimientos locales, conexiones y experiencias! Descárgala ahora y únete a tu tribu local.',
+      error: 'Error al Compartir',
+      errorMessage: 'No se pudo compartir la aplicación. Por favor, inténtalo de nuevo.',
+    },
+  },
+
+  // Common
+  common: {
+    continue: 'Continuar',
+    skip: 'Omitir',
+    next: 'Siguiente',
+    back: 'Atrás',
+    done: 'Hecho',
+    cancel: 'Cancelar',
+    save: 'Guardar',
+    submit: 'Enviar',
+    loading: 'Cargando...',
+    error: 'Error',
+    retry: 'Reintentar',
+    ok: 'OK',
+    success: 'Éxito',
+  },
+
+  // Points Screen
+  points: {
+    title: 'Puntos',
+    rewardsClub: 'Club de recompensas',
+    yourPoints: 'Tus Puntos',
+    history: 'Historial',
+    exploreRewards: 'Explorar Recompensas',
+    yourRewards: 'Tus Recompensas',
+    sections: {
+      title: 'Secciones',
+      discover: 'Descubrir',
+      discoverSubtitle: 'Punto de Interés',
+      sales: 'Ventas',
+      salesSubtitle: '¡Compra Inteligente, Vende Inteligente!',
+      social: 'Social',
+      socialSubtitle: 'Conecta y Participa',
+      forum: 'Foro',
+      forumSubtitle: 'Expresa tu Opinión',
+      groups: 'Grupos',
+      groupsSubtitle: 'Descubre Comunidades Afines',
+      events: 'Eventos',
+      eventsSubtitle: 'No te Pierdas Ningún Momento',
+    },
+  },
+};

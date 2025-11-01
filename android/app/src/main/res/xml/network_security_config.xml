@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext traffic for development -->
+    <debug-overrides>
+        <trust-anchors>
+            <!-- Trust user added CAs while debugging -->
+            <certificates src="user" />
+            <certificates src="system" />
+        </trust-anchors>
+    </debug-overrides>
+    
+    <!-- Base config for all domains -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    
+    <!-- Allow specific domains that might not have valid certificates -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Add your API domains here if needed -->
+        <domain includeSubdomains="true">digitaltribe.in</domain>
+        <domain includeSubdomains="true">dtribe.net</domain>
+    </domain-config>
+</network-security-config>

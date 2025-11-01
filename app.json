@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Dtribe",
+    "slug": "DtribeApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icons/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "dtribe",
+    "splash": {
+      "image": "./src/assets/icons/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.digitaltribe.dtribe",
+      "icon": {
+        "dark": "./src/assets/icons/ios-dark.png",
+        "light": "./src/assets/icons/ios-light.png",
+        "tinted": "./src/assets/icons/ios-tinted.png"
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We need your location to provide the best service.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to provide the best service.",
+        "NSLocationAlwaysUsageDescription": "We need your location to provide the best service.",
+        "NSCameraUsageDescription": "We needs camera permissions to allow you to upload profile photos.",
+        "NSPhotoLibraryAddUsageDescription": "We needs photo library permissions to allow you to upload profile images.",
+        "NSPhotoLibraryUsageDescription": "We needs photo library permissions to allow you to upload profile images."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/icons/adaptive-icon.png",
+        "monochromeImage": "./src/assets/icons/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "icon": "./src/assets/icons/icon.png",
+      "edgeToEdgeEnabled": true,
+      "package": "in.digitaltribe.dtribe",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/icons/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c5d0f3a3-f823-4de4-b491-d78f7692c56d"
+      }
+    },
+    "owner": "malyalasasanka",
+    "plugins": [
+      "expo-video"
+    ]
+  }
+}
